@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 23:15:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:29:31 +0000</lastBuildDate>
     <item>
       <title>v2.1.336</title>
       <link>https://github.com/anthropics/claude-code/blob/d0f20d0b76d8bf6deb20e466812da7cc7190ab27/CHANGELOG.md</link>
