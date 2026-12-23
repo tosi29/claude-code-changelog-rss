@@ -7,7 +7,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:09:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:26:26 +0000</lastBuildDate>
+    <item>
+      <title>v2.1.357</title>
+      <link>https://github.com/anthropics/claude-code/blob/ba980a079a9d82f8c19980d3419eb152b4144442/CHANGELOG.md</link>
+      <description>- Bug fixes and reliability improvements</description>
+      <guid isPermaLink="true">https://github.com/anthropics/claude-code/blob/ba980a079a9d82f8c19980d3419eb152b4144442/CHANGELOG.md</guid>
+      <pubDate>Wed, 23 Dec 2026 03:04:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.1.356</title>
+      <link>https://github.com/anthropics/claude-code/blob/7403d88521ec124142433e7f689de77cc2bc86f1/CHANGELOG.md</link>
+      <description>- Bug fixes and reliability improvements</description>
+      <guid isPermaLink="true">https://github.com/anthropics/claude-code/blob/7403d88521ec124142433e7f689de77cc2bc86f1/CHANGELOG.md</guid>
+      <pubDate>Tue, 22 Dec 2026 18:44:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.1.355</title>
+      <link>https://github.com/anthropics/claude-code/blob/50820811acfa1bac3853e9931903fe4904eba719/CHANGELOG.md</link>
+      <description>- Bug fixes and reliability improvements</description>
+      <guid isPermaLink="true">https://github.com/anthropics/claude-code/blob/50820811acfa1bac3853e9931903fe4904eba719/CHANGELOG.md</guid>
+      <pubDate>Tue, 22 Dec 2026 05:55:07 +0000</pubDate>
+    </item>
     <item>
       <title>v2.1.354</title>
       <link>https://github.com/anthropics/claude-code/blob/5871ec6ea95113fc2d9de352db98b91eb6a48862/CHANGELOG.md</link>
@@ -3820,8 +3841,7 @@
 - Fixed Pro and Max accounts being offered feedback drafts that their organization would refuse
 - Fixed Claude in Chrome's policy message telling people to contact their admin when no admin setting can turn it on
 - Fixed the artifact preview sometimes opening a different artifact than the one Claude just published
-- Fixed certificate name-constraint errors being retried for minutes; they now fail at once with a message that says what to fix
-- Fixed `claude --teleport` opening an empty session when</description>
+- Fixed certificate name</description>
       <guid isPermaLink="true">https://github.com/anthropics/claude-code/blob/89eb88e3357be13ae7fcf8966144ad32f44def33/CHANGELOG.md</guid>
       <pubDate>Thu, 12 Nov 2026 22:11:53 +0000</pubDate>
     </item>
