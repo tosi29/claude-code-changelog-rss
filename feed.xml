@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 04:26:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:33:34 +0000</lastBuildDate>
+    <item>
+      <title>v2.1.358</title>
+      <link>https://github.com/anthropics/claude-code/blob/ff48a07d3757af172f872b73df0d97143f0330d9/CHANGELOG.md</link>
+      <description>- Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out &amp;&amp; rm -rf *`, instead of asking or refusing</description>
+      <guid isPermaLink="true">https://github.com/anthropics/claude-code/blob/ff48a07d3757af172f872b73df0d97143f0330d9/CHANGELOG.md</guid>
+      <pubDate>Thu, 24 Dec 2026 03:54:22 +0000</pubDate>
+    </item>
     <item>
       <title>v2.1.357</title>
       <link>https://github.com/anthropics/claude-code/blob/ba980a079a9d82f8c19980d3419eb152b4144442/CHANGELOG.md</link>
@@ -3839,9 +3846,7 @@
 - Fixed a multi-row status line being pushed off screen by a long prompt in the fullscreen renderer
 - Fixed a case where certificate errors behind a TLS-inspecting proxy persisted when the proxy itself is reached over `https://`
 - Fixed Pro and Max accounts being offered feedback drafts that their organization would refuse
-- Fixed Claude in Chrome's policy message telling people to contact their admin when no admin setting can turn it on
-- Fixed the artifact preview sometimes opening a different artifact than the one Claude just published
-- Fixed certificate name</description>
+- Fixed Claude in Chrome's policy message telling people to contact their admin</description>
       <guid isPermaLink="true">https://github.com/anthropics/claude-code/blob/89eb88e3357be13ae7fcf8966144ad32f44def33/CHANGELOG.md</guid>
       <pubDate>Thu, 12 Nov 2026 22:11:53 +0000</pubDate>
     </item>
